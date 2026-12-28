@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090b">
+  <meta name="description" content="張宇凱的個人介紹頁，分享興趣與專長。">
+  <title>張宇凱｜個人介紹</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #09090b;
+      --panel: #141419;
+      --muted: #a1a1aa;
+      --text: #f4f4f5;
+      --accent: #a78bfa;
+      --line: rgba(255,255,255,.1);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse at 15% 10%, rgba(124,58,237,.18), transparent 38%),
+        radial-gradient(ellipse at 90% 80%, rgba(59,130,246,.12), transparent 35%),
+        var(--bg);
+      font-family: "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: auto; }
+    header { display:flex; justify-content:space-between; align-items:center; padding:26px 0; }
+    .brand { font-weight:800; letter-spacing:.12em; }
+    nav { display:flex; gap:24px; color:var(--muted); font-size:.92rem; }
+    nav a:hover { color:var(--text); }
+    .hero { min-height:68vh; display:grid; align-content:center; padding:72px 0 90px; }
+    .eyebrow { color:var(--accent); font-size:.82rem; letter-spacing:.22em; font-weight:700; }
+    h1 { font-size:clamp(3.5rem, 11vw, 7.5rem); line-height:1.05; letter-spacing:-.06em; margin:18px 0; }
+    h1 span { color:var(--accent); }
+    .intro { max-width:560px; color:var(--muted); font-size:1.08rem; }
+    .actions { display:flex; gap:12px; margin-top:30px; flex-wrap:wrap; }
+    .btn { border:1px solid var(--line); border-radius:999px; padding:10px 20px; font-weight:650; transition:.2s; }
+    .btn.primary { background:var(--text); color:#111; border-color:var(--text); }
+    .btn:hover { transform:translateY(-2px); border-color:var(--accent); }
+    section { padding:58px 0; border-top:1px solid var(--line); }
+    .section-head { display:flex; align-items:baseline; gap:14px; margin-bottom:26px; }
+    .section-head h2 { margin:0; font-size:1.8rem; }
+    .section-head small { color:var(--muted); letter-spacing:.12em; }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .card { background:linear-gradient(145deg, rgba(255,255,255,.065), rgba(255,255,255,.025)); border:1px solid var(--line); border-radius:22px; padding:26px; min-height:190px; }
+    .icon { font-size:2rem; display:block; margin-bottom:20px; }
+    .card h3 { margin:0 0 8px; font-size:1.2rem; }
+    .card p { color:var(--muted); margin:0; font-size:.95rem; }
+    .quote { font-size:clamp(1.5rem,4vw,2.5rem); line-height:1.4; max-width:780px; font-weight:700; letter-spacing:-.03em; }
+    .quote span { color:var(--accent); }
+    footer { border-top:1px solid var(--line); padding:26px 0 40px; color:var(--muted); font-size:.88rem; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    @media (max-width:700px) {
+      nav { gap:13px; font-size:.82rem; }
+      .cards { grid-template-columns:1fr; }
+      .hero { min-height:62vh; padding:55px 0 70px; }
+      section { padding:42px 0; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } *, *::before, *::after { transition:none !important; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#top">YK.</a>
+      <nav aria-label="主要導覽">
+        <a href="#about">關於我</a>
+        <a href="#interests">興趣</a>
+        <a href="#skills">專長</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" style="border:0">
+        <div class="eyebrow">HELLO, NICE TO MEET YOU</div>
+        <h1>我是<span>張宇凱</span><br>很高興認識你。</h1>
+        <p class="intro">喜歡騎車、打球，也享受和朋友一起玩樂的時光。這裡是我的個人小天地，歡迎認識我！</p>
+        <div class="actions">
+          <a class="btn primary" href="#about">認識我 ↓</a>
+          <a class="btn" href="#interests">看看我的興趣</a>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="section-head"><h2>關於我</h2><small>ABOUT ME</small></div>
+        <p class="intro">嗨！我是張宇凱。平常喜歡到處走走、動一動，也喜歡和朋友交流。對我來說，生活就是持續體驗新事物，享受每個當下。</p>
+      </section>
+
+      <section id="interests">
+        <div class="section-head"><h2>我的興趣</h2><small>MY INTERESTS</small></div>
+        <div class="cards">
+          <article class="card">
+            <span class="icon" aria-hidden="true">🏍️</span>
+            <h3>騎車</h3>
+            <p>享受騎車兜風的自由感，看看沿途不同的風景。</p>
+          </article>
+          <article class="card">
+            <span class="icon" aria-hidden="true">🏀</span>
+            <h3>打球</h3>
+            <p>喜歡運動流汗，也享受和朋友一起在球場上拚搏。</p>
+          </article>
+          <article class="card">
+            <span class="icon" aria-hidden="true">🃏</span>
+            <h3>打牌</h3>
+            <p>我的專長之一，考驗觀察力、判斷力和臨場反應。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="section-head"><h2>我的專長</h2><small>MY SKILL</small></div>
+        <div class="quote">認真玩、用心享受，<span>打牌</span>就是我的拿手項目。</div>
+      </section>
+    </main>
+
+    <footer>
+      <span>© <span id="year"></span> 張宇凱</span>
+      <span>Thanks for visiting ✦</span>
+    </footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
